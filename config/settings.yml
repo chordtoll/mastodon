@@ -22,6 +22,27 @@ defaults: &defaults
   theme: 'system'
   trends: true
   trendable_by_default: false
+  reserved_usernames:
+    - abuse
+    - account
+    - accounts
+    - administration
+    - administrator
+    - admins
+    - help
+    - helpdesk
+    - instance
+    - mod
+    - moderator
+    - moderators
+    - mods
+    - owner
+    - root
+    - security
+    - server
+    - staff
+    - support
+    - webmaster
   disallowed_hashtags: # space separated string or list of hashtags without the hash
   bootstrap_timeline_accounts: ''
   activity_api_enabled: true
