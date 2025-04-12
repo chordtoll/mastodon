@@ -21,6 +21,7 @@ Rails.application.configure do
     :el,
     :en,
     :'en-GB',
+    :'en-TOOT',
     :eo,
     :es,
     :'es-AR',

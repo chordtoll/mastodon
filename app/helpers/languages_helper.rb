@@ -230,6 +230,7 @@ module LanguagesHelper
   # regional variants specifically
   REGIONAL_LOCALE_NAMES = {
     'en-GB': 'English (British)',
+    'en-TOOT': 'English (Toots)',
     'es-AR': 'Español (Argentina)',
     'es-MX': 'Español (México)',
     'fr-CA': 'Français (Canadien)',
